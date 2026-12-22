@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Jaxion</string>
+    <string name="tagline">Smart shopping, always in stock</string>
+    <string name="search_hint">Search Jaxion products, brands…</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_account">Orders</string>
+    <string name="nav_admin">Admin</string>
+    <string name="delivery_label">Delivering to 110001 • Express</string>
+    <string name="hero_badge">MEGA DEALS LIVE</string>
+    <string name="hero_title">Big Jaxion\nSavings Fest</string>
+    <string name="hero_subtitle">Up to 60% off • Instant in-stock swaps</string>
+    <string name="hero_cta">Shop Deals</string>
+    <string name="out_of_stock">Out of Stock</string>
+    <string name="in_stock">In Stock</string>
+    <string name="low_stock">Low Stock</string>
+    <string name="replaced_badge">Smart Alternative</string>
+    <string name="replacement_available">Alternative Ready</string>
+    <string name="view_alternative">View Alternative</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="go_to_cart">Go to Cart</string>
+    <string name="admin_panel_title">Admin Panel</string>
+    <string name="admin_panel_subtitle">Manage inventory &amp; out-of-stock swaps</string>
+    <string name="add_product">Add Product</string>
+    <string name="edit_product">Edit Product</string>
+    <string name="set_replacement">Set Replacement</string>
+    <string name="local_storage_note">All catalog &amp; admin changes save locally on this device.</string>
+</resources>

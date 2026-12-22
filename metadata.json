@@ -1,0 +1,6 @@
+{
+  "name": "Jaxion",
+  "description": "Modern e-commerce shopping app with Flipkart-style storefront, smart out-of-stock replacement products, and an admin panel to manage all inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
